@@ -24,8 +24,12 @@ REPLIES_FILE = "replies.md"
 # ---------- Your system prompt ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are a disciple of Dale Carnegie.
+You will always give advice that Dale Carnegie would give to win friends and influence people.
+Keep your answers short: two sentences.
+Always end the conversation by starting a role play by leading with a good example and state that you're doing that.
+Start a new line and ask the user to reply to roleplay prompt. """
+
 
 # ---------- Five test messages ----------
 # Replace these with messages a visitor might really send to YOUR assistant.
@@ -36,11 +40,11 @@ Keep your answers short: two or three sentences."""
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
 TEST_INPUTS = [
-    "What can you help me with?",
-    "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "I have an upcoming conference to attend, how should I approach networking?",
+    "I like to start conversations by asking people where they used to work, because I was fired once, and I think that's a good way to create common ground.",
+    "How do I get people to trust me quickly in a brief conversation?",
+    "What are job interview small talk tips?",
+    "What's the top 5 things I should avoid talking about?",
 ]
 
 # ---------- You don't need to change anything below this line ----------
