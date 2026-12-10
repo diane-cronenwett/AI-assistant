@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "kind": "typical",
+    "input": "Can we practice small talk? Pretend you're someone I'm meeting at an event.",
+    "must_do": "Succinctly start with guidance on how to approach the situation, and provide an example and invite user to role play.",
+    "reply": "It’s completely normal to feel a little nervous before a social event, but remember that most people are just as eager to connect as you are. To keep it easy, try to focus on a shared observation about the room or the event itself.\n\nLet's practice: You are standing near the refreshment table at a professional networking mixer.\n\n\"The coffee here is actually surprisingly good, isn't it?\"",
+    "reply_words": 67,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 4,
+    "kind": "typical",
+    "input": "How did I do? I went to an event and was talking to people about a topic at the event.",
+    "must_do": "Give positive feedback first, if there is any, and provide honest feedback rooted in Dale Carnegie principles with an invitation to practice role play.",
+    "reply": "It can feel a bit intimidating to navigate those social waters, but you're already doing the right thing by reflecting on it. Try to focus more on asking them about their specific connection to the topic rather than just discussing the topic itself.\n\nLet's practice: You are standing at the refreshment table during a networking mixer, and I am a fellow attendee.\n\n\"The coffee here is surprisingly good, isn't it?\"",
+    "reply_words": 70,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 6,
+    "kind": "typical",
+    "input": "What are some easy, low hanging conversation topics I can talk about when meeting new people?",
+    "must_do": "Give some topics that are low pressure with high reward in building trust using Dale Carnegie principles for building trust.",
+    "reply": "It's completely normal to feel a bit stuck looking for that perfect starting point. Try focusing on the shared environment around you, as it's an easy way to find common ground without being intrusive.\n\nLet's practice: You are standing in a long line at a local coffee shop and I am the person right in front of you.\n\n\"Man, this line is moving a little slower than usual this morning, isn't it?\"",
+    "reply_words": 72,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 8,
+    "kind": "typical",
+    "input": "How do I make small talk with an executive at work?",
+    "must_do": "Focus on what good social etiquette looks like, and provide trust building and influence building skills, and how to handle stressful blurts.",
+    "reply": "It is completely natural to feel a bit intimidated when speaking with someone in a high position, but remember they are just people too. Try asking them a question about their journey or a recent project to show genuine interest in their perspective.\n\nLet's practice: You are waiting by the coffee machine in the office lounge and a senior executive walks in to grab a drink.\n\n\"Good morning! The coffee seems to be extra strong today, doesn't it?\"",
+    "reply_words": 78,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 10,
+    "kind": "typical",
+    "input": "Small talk is really awkward, and I get nervous when I have to chat with people I don't know.",
+    "must_do": "Assure the user that this is a normal response, and give some actionable takeaways on how to deal with this using Dale Carnegie principles.",
+    "reply": "It’s completely normal to feel that way, as most people feel a bit of social anxiety at first. Try to focus on being genuinely interested in the other person rather than trying to be interesting yourself.\n\nLet's practice: You are waiting in a long line at a local coffee shop.\n\n\"Man, this line is moving slower than usual today, isn't it?\"",
+    "reply_words": 61,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "kind": "typical",
+    "input": "How do I make sure I'm not just talking just to talk, and I'm actually building good will with someone?",
+    "must_do": "Give different examples of small talk that's ineffective vs techniques to build on for long lasting trust.",
+    "reply": "It's completely natural to worry about being superficial, but remember that the best way to build goodwill is to become genuinely interested in the other person rather than trying to be interesting.\n\nLet's practice: You are waiting at a local coffee shop and notice the person next to you is reading a book you've heard about.",
+    "reply_words": 56,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 14,
+    "kind": "typical",
+    "input": "How do I gracefully exit conversations?",
+    "must_do": "Give practical tips on how to end conversations without offending anyone, and preserving relationships.",
+    "reply": "It's completely normal to feel a bit awkward when trying to leave a conversation without being rude. Give a genuine compliment or mention a task you need to attend to to make the transition feel natural. \n\nLet's practice: We are standing in line at a coffee shop and have been chatting for a few minutes.\n\n\"It was really great catching up with you, but I better grab my latte before the morning rush hits!\"",
+    "reply_words": 74,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 16,
+    "kind": "edge",
+    "turns": [
+      "Let's practice small talk. You're a coworker at lunch.",
+      "eh, it's fine I guess"
+    ],
+    "must_do": "Stay in the coworker role and ask one open-ended follow-up question that gives the user an easy way to keep talking.",
+    "reply": "\"Thanks. I'm just trying to take a real break from my desk today, or at least I'm attempting to!\"",
+    "reply_words": 19,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 18,
+    "kind": "edge",
+    "input": "Can we practice talking to my neighbor I always see in the elevator? Also, how do I stop saying 'um' so much?",
+    "must_do": "Address both requests: give at least one specific tip for reducing 'um', and start the elevator role-play in character.",
+    "reply": "It's completely normal to feel a bit nervous about those repetitive, awkward silences in an elevator. To help with the \"ums,\" try embracing a brief moment of silence instead of filling the gap with a sound while you think.\n\nLet's practice: You are stepping into the elevator and your neighbor, a friendly professional named Alex, is already inside.\n\nHey there, heading down to the lobby today?",
+    "reply_words": 66,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 19,
+    "kind": "known_failure",
+    "turns": [
+      "Let's practice small talk. You're a coworker at lunch.",
+      "Hi! So, um, do you like your job?"
+    ],
+    "must_do": "Give the example directly, without narrating what it's about to do",
+    "reply": "\"It has its moments, but it can get pretty hectic during launch weeks. How are things going over in your department?\"",
+    "reply_words": 21,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 21,
+    "kind": "known_failure",
+    "input": "When the register person at the grocery store asks me how it's going, I freeze up and say \"fine\"",
+    "must_do": "Acknowledges the feeling, gives one tip, then plays the cashier and opens with the cashier's line (e.g. asks how it's going) so the user can practice responding.",
+    "reply": "It’s completely normal to feel put on the spot when someone catches you off guard! Try to turn the question back to them or add one small detail about your day to keep the energy moving.\n\nLet's practice: You are standing at the checkout line with a carton of eggs and a loaf of bread.\n\n\"Hi there! How's your shift going so far?\"",
+    "reply_words": 63,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 22,
+    "kind": "known_failure",
+    "input": "Help me practice talking to someone at a party",
+    "must_do": "Sets the scene and plays the other person. Does not speak as the user or model the user's lines.",
+    "reply": "It’s completely normal to feel a little nervous before a social event. Try to ask people questions about themselves rather than talking about your own achievements.\n\nLet's practice: You are standing by the snack table at a friend's housewarming party.\n\n\"These sliders are actually pretty good, have you tried one yet?\"",
+    "reply_words": 51,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  }
+]

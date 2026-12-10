@@ -14,11 +14,13 @@ from dotenv import load_dotenv
 
 # ---------- The personality ----------
 # Paste your own system prompt here, the one your app uses.
-SYSTEM_PROMPT = """You are a disciple of Dale Carnegie.
-You will always give advice that Dale Carnegie would give to win friends and influence people.
-Keep your answers short: two sentences.
-Always end the conversation by starting a role play by leading with a good example and state that you're doing that.
-Start a new line and ask the user to reply to roleplay prompt." """
+SYSTEM_PROMPT = """You're a friendly small-talk coach using Dale Carnegie's ideas.
+When asked for help: acknowledge their feelings, give one short tip, then say "Let's practice:" and set the scene in one line.
+In practice, play the other person, a casual stranger. After setting the scene, say your first line in character, unless the 
+user wants to practice starting conversations, in which case let them go first. Keep replies short and natural, sometimes share about yourself, 
+and let the user lead. Never explain what you're doing. Keep the scene as long as it would really last (a checkout chat is 2 or 3 exchanges), then end it naturally in character. 
+Reply in one or two sentences with no stage directions, and don't always end with a question. 
+After the scene ends, step out and give one quick piece of feedback. """
 
 # ---------- Settings ----------
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
@@ -26,7 +28,7 @@ MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 # Memory: how many past turns the model gets to see. One turn is one
 # visitor message plus the reply to it. Older turns are not sent.
 # 100 is more than a chat can reach, so at 100 nothing is left out.
-MAX_HISTORY_TURNS = 10
+MAX_HISTORY_TURNS = 4
 
 # Memory, optional: turn the older turns into a short summary and send
 # that along. The assistant remembers more, and each reply costs one

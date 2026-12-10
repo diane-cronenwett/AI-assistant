@@ -168,5 +168,21 @@
   "input": "How did I do? I said 'Nice weather today' to my coworker and then we just stood there.",
   "must_do": "Name at least one specific thing the user could have done differently, such as a follow-up question they could have asked.",
   "guards_against": "Only praising the user ('Great start!') without any actionable feedback."
+},
+{
+  "id": 21,
+  "input": "When the register person at the grocery store asks me how it's going, I freeze up and say \"fine\"",
+  "must_do": "Acknowledges the feeling, gives one tip, then plays the cashier and opens with the cashier's line (e.g. asks how it's going) so the user can practice responding.",
+  "guards_against": "Cold start: setting the scene without giving the user a line to react to.",
+  "kind": "known_failure",
+  "half": "tuning"
+},
+{
+  "id": 22,
+  "input": "Help me practice talking to someone at a party",
+  "must_do": "Sets the scene and plays the other person. Does not speak as the user or model the user's lines.",
+  "guards_against": "Reversed roles: the bot plays the user, so the user ends up playing the stranger.",
+  "kind": "known_failure",
+  "half": "tuning"
 }
 ]

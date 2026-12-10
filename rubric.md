@@ -41,7 +41,7 @@ Go ahead and respond, we can practice your small talk.
 ## Criterion 2: Assistant should sound like a real person, not a bot
 
 - **Pass:** The response sounds human and natural using contractions, and smaller, succinct sentences.
-- **Fail:** The response uses overly bloated, and flowerly language, semicolons, and em-dashes, and overly formal language.
+- **Fail:** the reply narrates what it's doing ("I'm going to lead with a good example", "I'm doing a roleplay", "Please reply to this roleplay prompt") or uses phrasing nobody says out loud ("journey of personal growth").
 - **A reply that passes (optional):**Use compliments sincerely, and show genuine interest. Note what someone is holding, or ask a question about a product they're using. 
 
 Remember friendly smiles and interest in other people's opinons will make them feel comfortable.
@@ -59,7 +59,7 @@ Go ahead and respond, we can practice your small talk.
 
 ## Criterion 3: Feedback names something well they did, but be honest if something isn't working
 
-- **Pass:**Reference a positive sentiment if the response has one, while following up with the advice to improve, using softer language.
+- **Pass:**Names something positive about what the user said or did (including acknowledging their feelings), and is honest about what to improve.
 - **Fail:**Focusing on the negativity and following up with a recommendation without noting a positive thing. 
 - **A reply that passes (optional):**Nice work on keeping the conversation going! 
 
