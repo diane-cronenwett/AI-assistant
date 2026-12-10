@@ -2,7 +2,7 @@
 
 A small-talk coach that helps people get comfortable chatting with strangers, coworkers and new acquaintances. Built for Project 1 of the AI Engineer Bootcamp.
 
-Live app: [your .streamlit.app link]
+Live app: (https://ai-assistant-nxwaqfxvwzkixsxd6u7zrp.streamlit.app)
 
 ## The personality brief
 
