@@ -10,19 +10,21 @@ I score replies with a [N]-criterion rubric (rubric.md) on a test set of 20 case
 
 | | Before | After |
 |---|---|---|
-| Quality: replies that pass every criterion | 1 of 10 (10%) | [X] of 10 ([X]0%) |
-| Cost: tokens for a ten-turn chat | [tokens] | [tokens] |
+| Quality: replies that pass every criterion | 1 of 10 (10%) | 10 of 10 (100%) |
+| Cost: tokens for a ten-turn chat | 8,736 (7,445 in, 1,291 out) | 7,190 (6,160 in, 1,030 out), about 18% fewer |
 | Robustness: still answers when the API fails? | No, it shows the raw error | Yes, it tries up to 3 times, then shows a friendly message |
 
 What changed between the two columns:
 - **Prompt:** [one or two sentences, e.g. removed the instructions that made the bot narrate what it was doing, and changed the role-play so the bot plays the other person and the user practices]
-- **History:** the assistant sees only the last [N] turns, and older turns are summarized
+- **History:** the assistant sees only the last 4 turns, and older turns are summarized
 - **Retries:** failed calls are tried up to 3 times, with a wait in between
 - **Cost:** the app counts tokens and shows the cost in the sidebar
 
-[One honest paragraph on the quality number. If the change is big, name what caused it (e.g. Criterion 2, "sounds like a real person," went from 1/10 to X/10). If it's small, say so: with 10 cases, one reply is 10 points.]
+The big jump came from the prompt. Criterion 2, "sounds like a real person," went from 1 of 10 to 10 of 10 once I removed the lines that made the assistant narrate what it was doing ("I'm going to lead with a good example", "Please reply to this roleplay prompt") and had it play the other person in the role-play.
 
-A ten-turn chat costs about $[amount].
+I'm cautious about the 100%. It's one run of 10 cases, scored by me, and no criterion failed even once, so the rubric hasn't shown it can catch the problems I still see by hand. [Add anything you noticed, e.g. replies that passed the rubric but missed their must_do.]
+
+A ten-turn chat costs about $0.00043, down from $0.00053. Part of the saving is the shorter history and part is the shorter replies from the new prompt, so I can't credit it all to the history limit.
 
 ## Where it still fails
 
@@ -40,4 +42,3 @@ One limit the test set can't show: [e.g. I only tested English, and only with te
 - [Shorten the system prompt, if it's a big part of the input tokens]
 - [Add a test case for a long practice conversation, using a summary as the first turn]
 - [Something else you noticed]
-

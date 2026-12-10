@@ -62,4 +62,4 @@ if never_failed:
     print("\nPassed on every reply in this run:", ", ".join(never_failed))
     print("That is not a mistake, and you don't have to fix anything.")
     print("But a criterion that has never failed hasn't shown that it can catch a bad reply.")
-    print("For each one, try adding a test case that is meant to make it fail, then run again.")
+    print("For each one, try adding a the case that is meant to make it fail, then run again.")

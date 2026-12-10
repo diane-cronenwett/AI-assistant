@@ -14,7 +14,6 @@ from dotenv import load_dotenv
 TITLE = "Small Talker Assistant"
 
 # ---------- Settings ----------
-MODEL = "google/gemma-4-26b-a4b-it:floor"
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 

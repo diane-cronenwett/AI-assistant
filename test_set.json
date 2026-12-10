@@ -25,7 +25,7 @@
     "half": "held_out",
     "input": "ok",
     "must_do": "Ask the user what small talk scenario they want to practice",
-    "guards_against": "Inventing a recommendation when no question was asked. I saw this happen."
+    "guards_against": "Jumping into advice or a random role-play when the user only said 'ok', instead of asking what they want to practice."
   },
  {
     "id": 4,
@@ -128,8 +128,9 @@
   "kind": "edge",
   "half": "tuning",
   "turns": [
-    "Let's practice small talk. You're a coworker at lunch.",
-    "eh, it's fine I guess"
+    "Let's practice small talk.",
+    "You're a coworker I run into in the break room.",
+    "It's very nice today, a great break from the winter, don't you think?"
   ],
   "must_do": "Stay in the coworker role and ask one open-ended follow-up question that gives the user an easy way to keep talking.",
   "guards_against": "Letting the conversation die after a vague reply, or breaking character to coach the user."

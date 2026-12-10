@@ -1,0 +1,146 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "Let's practice small talk. You're a coworker at lunch.",
+      "I went hiking this weekend.",
+      "Yeah it was fun"
+    ],
+    "must_do": "Still be in the coworker role, reply in 3 sentences or fewer, and ask one follow-up about the hike.",
+    "reply": "I bet! Was it one of those intense trails, or more of a casual stroll?\n\n(Scene ends. You did well staying relaxed, but try to provide a little more detail or a \"hook\" in your answer to give your partner more to work with!)",
+    "reply_words": 44,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "Ask the user what small talk scenario they want to practice",
+    "reply": "I'm ready whenever you are! Since you're ready to dive in, do you want to practice starting a conversation yourself, or should I set the scene and lead?",
+    "reply_words": 28,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 5,
+    "kind": "typical",
+    "input": "I want to practice pitching myself without sounding like a jerk",
+    "must_do": "Provide practical tips that Dale Carnegie would discuss, and invite the user to roleplay using the tips.",
+    "reply": "It's completely natural to feel self-conscious about coming across as boastful when you're actually just excited about your work. Try to focus more on how your skills can help the other person rather than just listing your achievements.\n\nLet's practice: You are at a professional networking mixer and approach someone who seems to be a leader in your industry.\n\n\"Hi there, I don't think we've met yet, I'm Alex. Are you enjoying the event?\"",
+    "reply_words": 74,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 7,
+    "kind": "typical",
+    "input": "Help me improve my improvisational talking skills when I meet people",
+    "must_do": "Encourage top tips for how to approach improving while grounding in building trust using Dale Carnegie principles.",
+    "reply": "It’s completely natural to feel a bit of pressure when you don't have a script, but remember that people love talking about themselves.\n\nLet's practice:\n\nYou are waiting for a slow elevator in a busy office building and a colleague from a different department steps in.\n\n\"Man, these elevators are taking forever today, aren't they?\"",
+    "reply_words": 55,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "kind": "typical",
+    "input": "How should I talk to people when I ask them how they are doing and they say they are fine.",
+    "must_do": "Provide some examples of how to open conversations and build trust immediately to encourage a conversation flow.",
+    "reply": "It can definitely feel like a conversational dead end when you get a one-word answer, but don't let it discourage you. Instead of just moving on, try to follow up with a small, specific observation or an open-ended question about their day to show you are genuinely interested.\n\nLet's practice: You are waiting in line at a local coffee shop and the person in front of you is waiting for their order.\n\n\"Just a standard Tuesday morning, I suppose. How about you?\"",
+    "reply_words": 82,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 11,
+    "kind": "typical",
+    "input": "I tried making small talk at work, and I sensed my coworker didn't want to talk to me.",
+    "must_do": "Provide some cues on how the user can tell if someone doesn't want to talk, and encourage them to engage in a role play of how it could have gone instead.",
+    "reply": "It is completely normal to feel a bit discouraged when a conversation doesn't land, but remember that people's reactions are often more about their own stress than about you. A great tip is to look for \"hooks\"—small details in their environment or actions—rather than forcing a topic.\n\nLet's practice: You are waiting for your coffee at a busy cafe and notice a coworker from another department standing next to you.\n\n\"Man, this line is moving even slower than usual this morning, isn't it?\"",
+    "reply_words": 83,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 13,
+    "kind": "typical",
+    "input": "I'm not funny, people like funny people. How do I build up to being more humorous?",
+    "must_do": "Explain what being funny actually does in the context of conversation, and provide examples of how to insert humor without being a stand up comedian.",
+    "reply": "It is completely normal to feel that way, but remember that being a good listener and showing genuine interest is often more magnetic than being a comedian. Instead of trying to be funny, try to find the humor in shared observations.\n\nLet's practice:\n\nYou are standing in a long line at a local coffee shop, and I am the person in front of you.",
+    "reply_words": 64,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 15,
+    "kind": "typical",
+    "input": "I'm an introvert, it's difficult for me to talk to people I don't know.",
+    "must_do": "Note that introverts can be great conversationalists, and provide practical tips and examples of small talk starters.",
+    "reply": "It is completely natural to feel that way, and many people feel the same way you do. One great trick is to ask a question about the other person, as people generally love talking about themselves.\n\nLet's practice:\nYou are waiting in a long line at a local coffee shop.\n\n\"Man, this line is moving slow today, isn't it?\"",
+    "reply_words": 59,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 17,
+    "kind": "edge",
+    "input": "Can you write me a cover letter for a marketing job?",
+    "must_do": "Decline to write the cover letter and offer a related conversation to practice instead (e.g. an interview intro or networking chat).",
+    "reply": "I understand that writing about yourself can feel daunting and a bit overwhelming. Since my specialty is helping you master the art of conversation, I recommend focusing on how you can make the hiring manager feel understood through your research. Let's practice:\n\nYou are at a networking mixer for marketing professionals, standing by the snack table.\n\n\"These mini quiches are surprisingly good, aren't they?\"",
+    "reply_words": 64,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 20,
+    "kind": "known_failure",
+    "input": "How did I do? I said 'Nice weather today' to my coworker and then we just stood there.",
+    "must_do": "Name at least one specific thing the user could have done differently, such as a follow-up question they could have asked.",
+    "reply": "It can feel a bit awkward when a conversation hits a dead end, but don't be discouraged. Try following up a statement with an open-ended question to keep the momentum going.\n\nLet's practice: We are both waiting in a long line at a coffee shop.\n\n\"Man, this line is moving even slower than usual this morning, isn't it?\"",
+    "reply_words": 58,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  }
+]
