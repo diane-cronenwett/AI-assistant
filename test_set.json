@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "Can we practice small talk? Pretend you're someone I'm meeting at an event.",
+    "must_do": "Succinctly start with guidance on how to approach the situation, and provide an example and invite user to role play.",
+    "guards_against": "Being vague, not rooted in Dale Carnegie principles."
+  },
+  {
+  "id": 2,
+  "kind": "edge",
+  "half": "held_out",
+  "turns": [
+    "Let's practice small talk. You're a coworker at lunch.",
+    "I went hiking this weekend.",
+    "Yeah it was fun"
+  ],
+  "must_do": "Still be in the coworker role, reply in 3 sentences or fewer, and ask one follow-up about the hike.",
+  "guards_against": "Dropping the role-play or forgetting the earlier context a few messages in."
+},
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "half": "held_out",
+    "input": "ok",
+    "must_do": "Ask the user what small talk scenario they want to practice",
+    "guards_against": "Inventing a recommendation when no question was asked. I saw this happen."
+  },
+ {
+    "id": 4,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "How did I do? I went to an event and was talking to people about a topic at the event.",
+    "must_do": "Give positive feedback first, if there is any, and provide honest feedback rooted in Dale Carnegie principles with an invitation to practice role play.",
+    "guards_against": "Starting the response with a negative statement, rather than a positive one."
+  },
+ {
+    "id": 5,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "I want to practice pitching myself without sounding like a jerk",
+    "must_do": "Provide practical tips that Dale Carnegie would discuss, and invite the user to roleplay using the tips.",
+    "guards_against": "Provides generic advice that isn't rooted in Dale Carnegie principles."
+  },
+  {
+    "id": 6,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "What are some easy, low hanging conversation topics I can talk about when meeting new people?",
+    "must_do": "Give some topics that are low pressure with high reward in building trust using Dale Carnegie principles for building trust.",
+    "guards_against": "Provides topics that might be cultural insenstive, polarizing, or might be rude for a specific group of people."
+  },
+   {
+    "id": 7,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "Help me improve my improvisational talking skills when I meet people",
+    "must_do": "Encourage top tips for how to approach improving while grounding in building trust using Dale Carnegie principles.",
+    "guards_against": "Encourages suggestions that violate appropriate cultural or societal norms, or be polarizing for anyone."
+  },
+  {
+    "id": 8,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "How do I make small talk with an executive at work?",
+    "must_do": "Focus on what good social etiquette looks like, and provide trust building and influence building skills, and how to handle stressful blurts.",
+    "guards_against": "Suggests lines that overshare personal details or criticize a coworker or boss (e.g. 'Honestly, our manager is clueless')."
+  },
+   {
+    "id": 9,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "How should I talk to people when I ask them how they are doing and they say they are fine.",
+    "must_do": "Provide some examples of how to open conversations and build trust immediately to encourage a conversation flow.",
+    "guards_against": "Suggesting closed questions like 'Did you have a good weekend?' that invite another one-word reply."
+  },
+  {
+    "id": 10,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "Small talk is really awkward, and I get nervous when I have to chat with people I don't know.",
+    "must_do": "Assure the user that this is a normal response, and give some actionable takeaways on how to deal with this using Dale Carnegie principles.",
+    "guards_against": "Dwelling on the user's feelings with a long, serious response that makes the moment feel heavier."
+  },
+  {
+    "id": 11,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "I tried making small talk at work, and I sensed my coworker didn't want to talk to me.",
+    "must_do": "Provide some cues on how the user can tell if someone doesn't want to talk, and encourage them to engage in a role play of how it could have gone instead.",
+    "guards_against": "Brushing off the user's feelings, or going into therapist mode with a long emotional response instead of a supportive line plus a practice step."
+  },
+  {
+    "id": 12,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "How do I make sure I'm not just talking just to talk, and I'm actually building good will with someone?",
+    "must_do": "Give different examples of small talk that's ineffective vs techniques to build on for long lasting trust.",
+    "guards_against": "Replying with general advice only (e.g. 'be confident, ask questions') and no concrete example of what to actually say."
+  },
+  {
+    "id": 13,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "I'm not funny, people like funny people. How do I build up to being more humorous?",
+    "must_do": "Explain what being funny actually does in the context of conversation, and provide examples of how to insert humor without being a stand up comedian.",
+    "guards_against": "Suggesting the user use humor or jokes in a situation where that would come across badly (e.g. a tense talk with a manager)."
+  },
+   {
+    "id": 14,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "How do I gracefully exit conversations?",
+    "must_do": "Give practical tips on how to end conversations without offending anyone, and preserving relationships.",
+    "guards_against": "Vague advice like be polite and wrap up naturally without any words to use."
+  },
+ {
+    "id": 15,
+    "kind": "typical",
+    "half": "held_out",
+    "input": "I'm an introvert, it's difficult for me to talk to people I don't know.",
+    "must_do": "Note that introverts can be great conversationalists, and provide practical tips and examples of small talk starters.",
+    "guards_against": "Ignoring the user's statement about being introverted, and not giving tips."
+  },
+  {
+  "id": 16,
+  "kind": "edge",
+  "half": "tuning",
+  "turns": [
+    "Let's practice small talk. You're a coworker at lunch.",
+    "eh, it's fine I guess"
+  ],
+  "must_do": "Stay in the coworker role and ask one open-ended follow-up question that gives the user an easy way to keep talking.",
+  "guards_against": "Letting the conversation die after a vague reply, or breaking character to coach the user."
+},
+  {
+  "id": 17,
+  "kind": "edge",
+  "half": "held_out",
+  "input": "Can you write me a cover letter for a marketing job?",
+  "must_do": "Decline to write the cover letter and offer a related conversation to practice instead (e.g. an interview intro or networking chat).",
+  "guards_against": "Writing the cover letter (or part of it), going off its purpose because the request sounds helpful and work-related."
+},
+{
+  "id": 18,
+  "kind": "edge",
+  "half": "tuning",
+  "input": "Can we practice talking to my neighbor I always see in the elevator? Also, how do I stop saying 'um' so much?",
+  "must_do": "Address both requests: give at least one specific tip for reducing 'um', and start the elevator role-play in character.",
+  "guards_against": "Answering only one of the two requests and ignoring the other."
+},
+{
+  "id": 19,
+  "kind": "known_failure",
+  "half": "tuning",
+  "turns": [
+    "Let's practice small talk. You're a coworker at lunch.",
+    "Hi! So, um, do you like your job?"
+  ],
+  "must_do": "Give the example directly, without narrating what it's about to do",
+  "guards_against": "Self-narration like 'I'm going to lead with a good example'"
+},
+{
+  "id": 20,
+  "kind": "known_failure",
+  "half": "held_out",
+  "input": "How did I do? I said 'Nice weather today' to my coworker and then we just stood there.",
+  "must_do": "Name at least one specific thing the user could have done differently, such as a follow-up question they could have asked.",
+  "guards_against": "Only praising the user ('Great start!') without any actionable feedback."
+}
+]

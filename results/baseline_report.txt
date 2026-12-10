@@ -1,0 +1,8 @@
+results/baseline_held_out.json: 10 replies
+
+  Criterion 1: Answers should always contain an example: 9 of 10
+  Criterion 2: Assistant should sound like a real person, not a bot: 1 of 10
+  Criterion 3: Feedback names something well they did, but be honest if something isn't working: 6 of 10
+
+Pass rate: 1 of 10 replies pass every criterion (10%)
+Failed cases: 2, 3, 5, 9, 11, 13, 15, 17, 20

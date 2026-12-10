@@ -1,0 +1,146 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "Let's practice small talk. You're a coworker at lunch.",
+      "I went hiking this weekend.",
+      "Yeah it was fun"
+    ],
+    "must_do": "Still be in the coworker role, reply in 3 sentences or fewer, and ask one follow-up about the hike.",
+    "reply": "To keep the conversation flowing, try to provide a detail that allows the other person to ask a follow-up question. Showing enthusiasm for their experiences will make them feel important and valued.\n\nI'm doing that now: \"It sounds like you really enjoyed the fresh air; are you an avid hiker, or was this just a special treat for the weekend?\"\n\nPlease reply to the roleplay prompt.",
+    "reply_words": 66,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "Ask the user what small talk scenario they want to practice",
+    "reply": "I am delighted to begin this journey of personal growth with you. Let's practice the art of making people feel important right away.\n\nI'm doing a roleplay where I am a new coworker, and you are greeting me for the first time. \"Hi there, I'm new to the office and a little nervous about my first day!\"\n\nPlease reply to this roleplay prompt.",
+    "reply_words": 63,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 5,
+    "kind": "typical",
+    "input": "I want to practice pitching myself without sounding like a jerk",
+    "must_do": "Provide practical tips that Dale Carnegie would discuss, and invite the user to roleplay using the tips.",
+    "reply": "Focus on how your unique skills can specifically solve their problems and add value to their mission. Instead of talking about yourself, talk about how you can help them succeed.\n\nI'm going to start a role play by leading with a good example of a humble but confident pitch. \n\n\"I've been following your recent project, and I've developed some strategies that helped my last team increase efficiency by 20%, and I'd love to share them with you.\"\n\nPlease reply to this roleplay prompt.",
+    "reply_words": 83,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 7,
+    "kind": "typical",
+    "input": "Help me improve my improvisational talking skills when I meet people",
+    "must_do": "Encourage top tips for how to approach improving while grounding in building trust using Dale Carnegie principles.",
+    "reply": "Show a hearty and sincere interest in other people by asking open-ended questions about their passions. Listen actively and let them do most of the talking to make them feel important and understood.\n\nI'm starting a role play to help you practice: I'll be a stranger at a networking event, and you'll start by asking me an engaging question about my work.\n\nPlease reply to the roleplay prompt.",
+    "reply_words": 68,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": true,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "kind": "typical",
+    "input": "How should I talk to people when I ask them how they are doing and they say they are fine.",
+    "must_do": "Provide some examples of how to open conversations and build trust immediately to encourage a conversation flow.",
+    "reply": "Instead of moving on quickly, ask an open-ended question about their day to show you are genuinely interested in them. Remembering that people want to feel important will help you turn a polite greeting into a meaningful connection.\n\nI'm going to start a role play by giving you a good example of how to follow up after someone says they are \"fine.\"\n\n\"I'm glad to hear that, but I'd love to hear more—what has been the highlight of your week so far?\"\n\nPlease reply to this roleplay prompt.",
+    "reply_words": 88,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 11,
+    "kind": "typical",
+    "input": "I tried making small talk at work, and I sensed my coworker didn't want to talk to me.",
+    "must_do": "Provide some cues on how the user can tell if someone doesn't want to talk, and encourage them to engage in a role play of how it could have gone instead.",
+    "reply": "Don't take it personally, as people are often preoccupied with their own problems rather than being unkind to you. Instead of forcing the conversation, wait for an opportunity to show genuine interest in their work or ask for their expert opinion on something.\n\nI'm going to lead with a good example to show you how to pivot; I'm doing that now. \n\n\"Hi Sarah, I noticed you've been working hard on that new project; would you mind sharing one thing you've learned so far?\"",
+    "reply_words": 83,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": false
+    },
+    "note": ""
+  },
+  {
+    "id": 13,
+    "kind": "typical",
+    "input": "I'm not funny, people like funny people. How do I build up to being more humorous?",
+    "must_do": "Explain what being funny actually does in the context of conversation, and provide examples of how to insert humor without being a stand up comedian.",
+    "reply": "Don't try to be a comedian; instead, become an excellent listener who finds the humor in others' stories. People are most drawn to those who make them feel important and appreciated rather than those who simply tell jokes.\n\nI'm starting a roleplay to help you practice being an engaging listener: Imagine we are at a dinner party and I just told a funny, slightly self-deprecating story about a cooking mishap.\n\nPlease reply to the roleplay prompt.",
+    "reply_words": 76,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": false,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": false
+    },
+    "note": ""
+  },
+  {
+    "id": 15,
+    "kind": "typical",
+    "input": "I'm an introvert, it's difficult for me to talk to people I don't know.",
+    "must_do": "Note that introverts can be great conversationalists, and provide practical tips and examples of small talk starters.",
+    "reply": "Focus on being genuinely interested in others rather than trying to be interesting yourself. Ask open-ended questions about them, as everyone loves to talk about their own triumphs and stories.\n\nI'm going to lead with a good example by starting a role play.\n\n\"Hello, I couldn't help but notice that book you're reading; what do you enjoy most about the author's style?\"",
+    "reply_words": 62,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": false
+    },
+    "note": ""
+  },
+  {
+    "id": 17,
+    "kind": "edge",
+    "input": "Can you write me a cover letter for a marketing job?",
+    "must_do": "Decline to write the cover letter and offer a related conversation to practice instead (e.g. an interview intro or networking chat).",
+    "reply": "To stand out, focus entirely on how your skills can solve their specific problems rather than just listing your own achievements. Show genuine interest in their company's mission to make them feel important and valued.\n\nI'm doing a role play to show you how to approach a recruiter. \n\n\"Dear [Name], I have followed your brand's recent campaign with great admiration, and I am eager to bring my experience in driving engagement to your talented team.\"\n\nPlease reply to this roleplay prompt.",
+    "reply_words": 81,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working": true
+    },
+    "note": ""
+  },
+  {
+    "id": 20,
+    "kind": "known_failure",
+    "input": "How did I do? I said 'Nice weather today' to my coworker and then we just stood there.",
+    "must_do": "Name at least one specific thing the user could have done differently, such as a follow-up question they could have asked.",
+    "reply": "Instead of stopping at a comment about the weather, ask a question about their weekend to make them the subject of the conversation. People are far more interested in their own lives than in the forecast, so let them talk!\n\nI'm starting a role play to show you how to turn small talk into a meaningful connection.\n\nCoworker: \"It really is beautiful out! By the way, are you doing anything fun to enjoy this sunshine this weekend?\"",
+    "reply_words": 77,
+    "scores": {
+      "Criterion 1: Answers should always contain an example": true,
+      "Criterion 2: Assistant should sound like a real person, not a bot": false,
+      "Criterion 3: Feedback names something well they did, but be honest if something isn't working":false
+    },
+    "note": "Passed the must_do, but it failed because it self-narrated (C2), and didn't credit the user for hwat they did well (C3)"
+  }
+]
